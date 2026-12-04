@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五姑娘影院_电视剧全集在线看_高清正版视频平台</title>
+<meta name="description" content="五姑娘影院官网，专注电视剧全集在线看的高清正版视频平台，汇聚原创剧集、创作者社区与精品内容生态，持续为用户提供值得信赖的观剧体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1d24'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%236ee7b7'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#14161c;
+  --ink-2:#1f222b;
+  --ink-3:#2b2f3a;
+  --line:rgba(255,255,255,.09);
+  --text:#e9ecf2;
+  --muted:#9ba3b3;
+  --glow:#6ee7b7;
+  --glow-2:#4cc9f0;
+  --pink:#f472b6;
+  --amber:#fbbf24;
+  --radius:16px;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+body{
+  margin:0;background:var(--ink);color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 .8em}
+.wrap{width:min(1180px,94vw);margin:0 auto}
+.grid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 吸顶区 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#123528,#173a2e 40%,#1a2a3c);
+  border-bottom:1px solid var(--line);
+  font-size:13px;color:#c9f7e3;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow);flex:none;animation:pulse 2.2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+.notice b{color:#fff;font-weight:600}
+.notice a{color:var(--glow);border-bottom:1px dashed rgba(110,231,183,.5);white-space:nowrap}
+header.site{
+  background:rgba(20,22,28,.88);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:20px;padding:13px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--glow),var(--glow-2));
+  display:grid;place-items:center;
+}
+.brand .mark svg{width:18px;height:18px}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px}
+.brand-name small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:400;line-height:1}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
+nav.main a{
+  padding:7px 12px;border-radius:9px;font-size:14px;color:var(--muted);transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--ink-3);color:#fff}
+.search{position:relative;display:flex;align-items:center;flex:none}
+.search input{
+  width:196px;padding:8px 12px 8px 34px;border-radius:10px;
+  background:var(--ink-2);border:1px solid var(--line);color:var(--text);
+  font-size:13px;outline:none;transition:.2s;
+}
+.search input:focus{border-color:var(--glow);width:230px;background:#171a21}
+.search .ico{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.6;font-size:13px;pointer-events:none}
+.search-fb{
+  position:absolute;top:calc(100% + 8px);right:0;width:280px;
+  background:var(--ink-2);border:1px solid var(--line);border-radius:12px;
+  padding:10px 12px;font-size:13px;color:var(--muted);display:none;box-shadow:0 18px 40px rgba(0,0,0,.5);
+}
+.search-fb.show{display:block}
+.search-fb strong{color:var(--glow)}
+.burger{display:none;width:40px;height:38px;border-radius:10px;background:var(--ink-2);border:1px solid var(--line);flex:none}
+.burger span{display:block;width:17px;height:2px;background:#fff;margin:3.5px auto;border-radius:2px;transition:.25s}
+
+/* ---------- 首屏 ---------- */
+.hero{padding:56px 0 44px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-20% -40% auto auto;width:720px;height:720px;
+  background:radial-gradient(circle,rgba(110,231,183,.14),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;color:var(--glow);border:1px solid rgba(110,231,183,.35);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(30px,4.6vw,52px);letter-spacing:-.5px;margin-bottom:18px}
+h1 em{font-style:normal;background:linear-gradient(92deg,var(--glow),var(--glow-2) 60%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:15.5px;color:var(--muted);max-width:56ch;margin-bottom:14px}
+.intro{font-size:14.5px;color:#c4cad6;max-width:58ch}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:11px;
+  font-size:14px;font-weight:600;transition:.2s;border:1px solid transparent;
+}
+.btn-p{background:linear-gradient(135deg,var(--glow),#49d6a1);color:#0b2b21}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(110,231,183,.28)}
+.btn-s{border-color:var(--line);background:var(--ink-2);color:var(--text)}
+.btn-s:hover{border-color:rgba(110,231,183,.5);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px;max-width:520px}
+.stat{background:var(--ink-2);border:1px solid var(--line);border-radius:13px;padding:13px 14px}
+.stat b{display:block;font-size:22px;color:var(--glow);letter-spacing:-.5px}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-art{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/12;background:#101319}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(12,16,22,.82);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:12.5px;color:#dbe3ef;
+}
+.hero-badge b{color:var(--glow)}
+
+/* ---------- 通用板块 ---------- */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,3vw,30px)}
+.sec-head p{color:var(--muted);font-size:14px;margin:6px 0 0;max-width:62ch}
+.chip{
+  font-size:12px;padding:4px 11px;border-radius:999px;background:rgba(110,231,183,.1);
+  color:var(--glow);border:1px solid rgba(110,231,183,.24);white-space:nowrap;
+}
+.chip.blue{background:rgba(76,201,240,.1);color:var(--glow-2);border-color:rgba(76,201,240,.26)}
+.chip.pink{background:rgba(244,114,182,.1);color:var(--pink);border-color:rgba(244,114,182,.26)}
+.chip.amber{background:rgba(251,191,36,.1);color:var(--amber);border-color:rgba(251,191,36,.26)}
+.card{background:var(--ink-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+.card:hover{border-color:rgba(110,231,183,.32)}
+
+/* 焦点 + 列表 */
+.focus-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px}
+.focus-main{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-cap{padding:18px 20px 20px;background:var(--ink-2)}
+.focus-cap h3{font-size:20px;margin-bottom:8px}
+.focus-cap p{font-size:13.5px;color:var(--muted);margin-bottom:12px}
+.meta{font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.meta b{color:#dfe5ef;font-weight:600}
+.vlist{display:flex;flex-direction:column;gap:13px}
+.vitem{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;
+  background:var(--ink-2);border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.2s;
+}
+.vitem:hover{border-color:rgba(110,231,183,.34);transform:translateX(3px)}
+.vnum{font-size:18px;font-weight:800;color:var(--ink-3);-webkit-text-stroke:1px rgba(255,255,255,.16);width:26px}
+.vitem h4{font-size:15px;margin-bottom:5px}
+.vitem p{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:6px}
+.acts{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted)}
+.act{display:inline-flex;align-items:center;gap:5px;transition:.15s;padding:2px 0}
+.act:hover{color:var(--glow)}
+.act.on{color:var(--pink)}
+.act svg{width:14px;height:14px}
+
+/* 关键词解析 */
+.knowledge{background:linear-gradient(180deg,#171a21,#14161c);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.k-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.k-col h3{font-size:17px;margin:0 0 8px;color:#fff}
+.k-col h3 span{color:var(--glow);margin-right:6px;font-size:13px}
+.k-col p{font-size:14px;color:#b8c0ce;margin-bottom:16px}
+.k-aside{display:flex;flex-direction:column;gap:14px}
+.kbox{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.kbox h4{font-size:14px;color:var(--glow);margin-bottom:6px}
+.kbox p{font-size:13px;color:var(--muted);margin:0}
+.kbox img{border-radius:10px;margin-top:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{border-radius:var(--radius);border:1px solid var(--line);background:var(--ink-2);overflow:hidden;display:flex;flex-direction:column}
+.topic .top{padding:18px 18px 0}
+.topic h3{font-size:16.5px;margin-bottom:7px}
+.topic .desc{font-size:13px;color:var(--muted);margin-bottom:10px}
+.topic .status{font-size:11.5px;color:var(--glow);display:inline-flex;align-items:center;gap:6px;margin-bottom:12px}
+.topic .status i{width:6px;height:6px;border-radius:50%;background:var(--glow);display:inline-block}
+.topic ul{list-style:none;margin:0;padding:0 18px 18px;display:flex;flex-direction:column;gap:8px}
+.topic li{font-size:12.5px;color:#c3cad6;padding-left:16px;position:relative}
+.topic li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:2px;background:var(--glow-2)}
+
+/* 作者 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;color:#0b2b21;flex:none}
+.author h4{font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h4 span{font-size:11px;font-weight:400;color:var(--muted)}
+.author .field{font-size:12px;color:var(--glow-2);margin:2px 0 6px}
+.author p{font-size:12.5px;color:var(--muted);margin:0}
+.author .nums{font-size:11.5px;color:#9aa3b2;margin-top:6px}
+.author .nums b{color:#dfe5ef}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.review{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.review .who{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--muted)}
+.review .who i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:700;color:#0b2b21;flex:none}
+.review p{font-size:13px;color:#c7ceda;margin:0}
+.review .stars{font-size:12px;color:var(--amber);letter-spacing:1px}
+
+/* FAQ / 动态 / 合作 */
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:30px}
+details.faq{background:var(--ink-2);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+details.faq summary{
+  cursor:pointer;padding:13px 16px;font-size:14px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--glow);font-size:18px;line-height:1;transition:.2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{padding:0 16px 14px;font-size:13px;color:var(--muted);margin:0}
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;font-size:13px;color:#c3cad6}
+.news-item time{font-size:11.5px;color:var(--glow);white-space:nowrap;padding-top:2px}
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.partner{
+  border:1px dashed var(--line);border-radius:11px;padding:14px 10px;text-align:center;
+  font-size:12.5px;color:var(--muted);transition:.2s;
+}
+.partner:hover{border-color:rgba(110,231,183,.4);color:var(--glow)}
+
+/* 页脚 */
+footer.site{background:#0f1116;border-top:1px solid var(--line);padding:46px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-brand p{font-size:13px;color:var(--muted);margin:12px 0 0;max-width:34ch}
+footer h5{font-size:13px;margin:0 0 12px;color:#fff;letter-spacing:.5px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+footer ul a{font-size:12.5px;color:var(--muted)}
+footer ul a:hover{color:var(--glow)}
+.foot-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#727b8b;
+}
+
+/* 悬浮 */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:13px;
+  background:var(--ink-3);border:1px solid var(--line);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{border-color:var(--glow);color:var(--glow)}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);
+  background:#0b2b21;border:1px solid rgba(110,231,183,.5);color:#c9f7e3;
+  padding:10px 18px;border-radius:11px;font-size:13px;opacity:0;pointer-events:none;
+  transition:.28s;z-index:90;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(6,8,12,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:100;padding:20px;
+}
+.modal.show{display:grid}
+.modal-box{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:24px;width:min(520px,100%);max-height:86vh;overflow:auto}
+.modal-box h3{font-size:18px;margin-bottom:6px}
+.modal-box .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal-box textarea,.modal-box input{
+  width:100%;background:#151821;border:1px solid var(--line);border-radius:10px;
+  color:var(--text);padding:10px 12px;font-size:13px;font-family:inherit;margin-bottom:12px;outline:none;
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+.modal-box textarea:focus,.modal-box input:focus{border-color:var(--glow)}
+.modal-close{float:right;font-size:20px;line-height:1;color:var(--muted)}
+
+@media(max-width:960px){
+  .hero-grid,.focus-layout,.k-grid,.split{grid-template-columns:minmax(0,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  :root{--sticky-h:150px}
+  nav.main{
+    display:none;order:5;width:100%;flex-direction:column;gap:2px;
+    padding:8px 0 4px;border-top:1px solid var(--line);margin-top:8px;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:10px 12px}
+  .burger{display:block;margin-left:auto}
+  .search{order:6;width:100%;margin-top:8px}
+  .search input,.search input:focus{width:100%}
+  .search-fb{width:100%}
+  .header-in{gap:12px}
+  .hero{padding:38px 0 30px}
+  .topic-grid,.review-grid,.author-grid,.partners{grid-template-columns:minmax(0,1fr)}
+  .author-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .stat b{font-size:18px}
+  .stat{padding:10px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-shell">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <b>官方发布</b>
+      <span>《长街灯火》全 32 集高清版已上线，支持全集一键连播</span>
+      <a href="#videos">前往观看 →</a>
+      <span style="color:#8fa8a0">｜</span>
+      <span>「冬日剧集挑战赛」报名开启，投稿即有机会入选首页推荐</span>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap header-in">
+      <a class="brand" href="#top" aria-label="五姑娘影院首页">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7z" fill="#0b2b21"/></svg>
+        </span>
+        <span class="brand-name">五姑娘影院<small>WUGUNIANG CINEMA</small></span>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#videos">剧集</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#about">品牌故事</a>
+      </nav>
+      <div class="search">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="q">搜索剧集</label>
+        <input id="q" type="search" placeholder="搜索剧集 / 创作者" autocomplete="off">
+        <div class="search-fb" id="searchFb" role="status" aria-live="polite"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 M1 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 高清正版 · 持续运营</span>
+        <h1 id="hero-title">五姑娘影院：<em>电视剧全集在线看</em>的企业级视频平台</h1>
+        <p class="lead">专注剧集内容深耕的原创视频品牌，以正版高清片库、创作者社区与品质化编排，陪伴用户度过每一个追剧夜晚。</p>
+        <p class="intro">作为国内垂直领域内值得信赖的电视剧内容平台，五姑娘影院官网汇聚原创剧集、经典重制与社区共创内容，坚持正版授权与专业审片标准，为创作者与观众搭建有温度的内容生态。从单集追更到全集连播，从弹幕短评到达人解析，我们希望每一次打开，都是一段真实而完整的观剧体验。</p>
+        <div class="hero-btns">
+          <a class="btn btn-p" href="#videos">开始追剧</a>
+          <a class="btn btn-s" href="#topics">查看专题</a>
+          <button class="btn btn-s" data-open="submitModal">我要投稿</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4,800+</b><span>正版剧集储量</span></div>
+          <div class="stat"><b>12.6万</b><span>活跃创作者</span></div>
+          <div class="stat"><b>98.2%</b><span>用户口碑好评</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23123029'/%3E%3Cstop offset='.55' stop-color='%2317202f'/%3E%3Cstop offset='1' stop-color='%23241a2c'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%236ee7b7' stop-opacity='.9'/%3E%3Cstop offset='1' stop-color='%234cc9f0' stop-opacity='.15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='480' fill='url(%23g1)'/%3E%3Ccircle cx='500' cy='120' r='150' fill='%236ee7b7' opacity='.12'/%3E%3Ccircle cx='120' cy='400' r='170' fill='%23f472b6' opacity='.1'/%3E%3Cg fill='none' stroke='url(%23g2)' stroke-width='2'%3E%3Cpath d='M60 340 L190 250 L280 300 L400 180 L540 240'/%3E%3Cpath d='M60 380 L190 300 L300 350 L430 230 L580 300' opacity='.45'/%3E%3C/g%3E%3Cg fill='%23e9ecf2'%3E%3Crect x='70' y='70' width='120' height='74' rx='8' opacity='.9'/%3E%3Crect x='86' y='88' width='88' height='6' rx='3' fill='%2314161c'/%3E%3Crect x='86' y='104' width='62' height='6' rx='3' fill='%2314161c'/%3E%3Crect x='86' y='120' width='74' height='6' rx='3' fill='%2314161c'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='320' cy='240' r='42' fill='%2314161c' opacity='.55'/%3E%3Cpath d='M308 222l30 18-30 18z' fill='%236ee7b7'/%3E%3C/g%3E%3Cg fill='%236ee7b7' opacity='.8'%3E%3Crect x='60' y='420' width='30' height='5' rx='2.5'/%3E%3Crect x='100' y='420' width='90' height='5' rx='2.5' opacity='.5'/%3E%3Crect x='200' y='420' width='60' height='5' rx='2.5' opacity='.3'/%3E%3C/g%3E%3C/svg%3E" alt="五姑娘影院首屏主视觉：深夜剧集播放界面与数据曲线" width="640" height="480">
+        <div class="hero-badge">正在热播 · <b>《长街灯火》</b> 全集已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口 M2 + M3 -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="videos-title">本周焦点与热门剧集</h2>
+          <p>编辑部精选与社区热度共同决定首页位置，所有剧集均为正版授权、高清画质，支持电视剧全集在线看与断点续播。</p>
+        </div>
+        <span class="chip">更新于 2026 / 12 / 01</span>
+      </div>
+
+      <div class="focus-layout">
+        <article class="focus-main">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232a1d2e'/%3E%3Cstop offset='1' stop-color='%23101826'/%3E%3C/linearGradient%3E%3ClinearGradient id='f2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fbbf24' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%23f472b6' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23f1)'/%3E%3Crect y='300' width='800' height='150' fill='%230b0e14' opacity='.7'/%3E%3Cg fill='%23fbbf24' opacity='.55'%3E%3Crect x='80' y='150' width='26' height='200'/%3E%3Crect x='140' y='110' width='34' height='240'/%3E%3Crect x='205' y='180' width='24' height='170'/%3E%3Crect x='260' y='130' width='40' height='220'/%3E%3C/g%3E%3Cg fill='%23f472b6' opacity='.4'%3E%3Crect x='420' y='170' width='30' height='180'/%3E%3Crect x='480' y='120' width='44' height='230'/%3E%3Crect x='555' y='190' width='26' height='160'/%3E%3C/g%3E%3Crect x='620' y='90' width='110' height='250' fill='none' stroke='url(%23f2)' stroke-width='2'/%3E%3Ccircle cx='675' cy='215' r='38' fill='%230b0e14' opacity='.6'/%3E%3Cpath d='M664 198l26 17-26 17z' fill='%23fbbf24'/%3E%3Cg fill='%23e9ecf2' opacity='.85'%3E%3Crect x='80' y='60' width='180' height='10' rx='5'/%3E%3Crect x='80' y='84' width='110' height='8' rx='4' opacity='.5'/%3E%3C/g%3E%3C/svg%3E" alt="焦点剧集《长街灯火》夜色街景主视觉海报" width="800" height="450">
+          <div class="focus-cap">
+            <div class="tags">
+              <span class="tag">年代剧</span><span class="tag">全集上线</span><span class="chip pink">编辑推荐</span>
+            </div>
+            <h3>《长街灯火》：一条老街，三代人的四十年</h3>
+            <p>五姑娘影院年度原创自制剧，4K 修复画质，全 32 集一次看齐。以南方小城长街为轴，讲述三户人家在时代更迭中的守望与告别。上线首周即登顶平台热度榜，社区短评突破 3.2 万条。</p>
+            <div class="meta">
+              <span>导演 · 沈行舟</span><span>播放 <b>1,286万</b></span><span>评分 <b>9.4</b></span>
+            </div>
+            <div class="acts" style="margin-top:14px">
+              <button class="act" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg><span class="n">2.4万</span></button>
+              <button class="act" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17l-5 3 1-6-4-4 6-1 2-5 2 5 6 1-4 4 1 6z"/></svg>收藏</button>
+              <button class="act" data-share>分享</button>
+              <button class="act" data-report>反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <span class="vnum">01</span>
+            <div>
+              <h4>《雾港十二时》第 2 季</h4>
+              <p>悬疑短剧，每集 25 分钟。港口小城的十二个小时，十二个不可靠的证人。</p>
+              <div class="tags"><span class="tag">悬疑</span><span class="tag">季更中</span></div>
+              <div class="acts">
+                <span>李迟 · 播放 862万</span>
+                <button class="act" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg><span class="n">1.8万</span></button>
+                <button class="act" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17l-5 3 1-6-4-4 6-1 2-5 2 5 6 1-4 4 1 6z"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="vnum">02</span>
+            <div>
+              <h4>《早餐铺的春天》全集</h4>
+              <p>治愈系生活剧，24 集。一间三十年的早餐铺，和它对面新开的咖啡店。</p>
+              <div class="tags"><span class="tag">治愈</span><span class="tag">完结</span></div>
+              <div class="acts">
+                <span>周见微 · 播放 624万</span>
+                <button class="act" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg><span class="n">9,420</span></button>
+                <button class="act" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17l-5 3 1-6-4-4 6-1 2-5 2 5 6 1-4 4 1 6z"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="vnum">03</span>
+            <div>
+              <h4>《山径》纪录片剧场</h4>
+              <p>8 集自然人文纪录片，跟拍四组山民家庭一整年，四季轮转尽在其中。</p>
+              <div class="tags"><span class="tag">纪录片</span><span class="tag">4K</span></div>
+              <div class="acts">
+                <span>顾南山 · 播放 431万</span>
+                <button class="act" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg><span class="n">7,180</span></button>
+                <button class="act" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17l-5 3 1-6-4-4 6-1 2-5 2 5 6 1-4 4 1 6z"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="vitem">
+            <span class="vnum">04</span>
+            <div>
+              <h4>《合租日记》第 4 季</h4>
+              <p>轻喜剧，每周三四更新。四个年轻人，一间老房子，和无数个加班的深夜。</p>
+              <div class="tags"><span class="tag">轻喜剧</span><span class="tag">连载</span></div>
+              <div class="acts">
+                <span>孟小满 · 播放 1,104万</span>
+                <button class="act" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.6-7 9-7 9z"/></svg><span class="n">3.1万</span></button>
+                <button class="act" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 17l-5 3 1-6-4-4 6-1 2-5 2 5 6 1-4 4 1 6z"/></svg></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 M15 -->
+  <section class="knowledge" id="about" aria-labelledby="know-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="know-title">关于「电视剧全集在线看」的深度解析</h2>
+          <p>五姑娘影院内容研究组整理，帮助用户理解平台规则、判定标准与观看体验背后的设计逻辑。</p>
+        </div>
+        <span class="chip blue">品牌故事 · 深度解析</span>
+      </div>
+      <div class="k-grid">
+        <div class="k-col">
+          <h3><span>01</span>为什么「全集」比「更新」更考验平台</h3>
+          <p>对观众来说，电视剧全集在线看意味着一次沉浸式的完整体验；对平台而言，这背后是一整套版权、转码、审核与调度的协同工程。五姑娘影院在剧集上线前，通常要完成授权文件核验、母版画质检测、字幕校对、分集切片与多码率转码五道流程。以一部 32 集都市剧为例，从拿到高清母版到全集上线，平均需要 11 个工作日，其中字幕校对与音轨对齐占去近一半时间。</p>
+          <p>平台坚持"全集可看即全片可看"，不做关键集的付费卡点，也不在正片前插入超过 15 秒的贴片。这一策略让五姑娘影院的口碑在用户社区中持续走高，也让创作者更愿意把完整作品交给官网首发。</p>
+          <h3><span>02</span>画质、音轨与字幕的三重标准</h3>
+          <p>高清不只是分辨率数字。五姑娘影院的正版剧集统一采用 H.265 编码，1080P 起步，年代剧与纪录片提供 4K 修复版本；音轨保留原始立体声或 5.1 声道，不做二次压缩混音；字幕提供简体、繁体与英文三套，并支持字号与底色自定义。我们在社区回收了 2,400 余条画质反馈，据此重制了 37 部老剧的修复版，其中包括大量 90 年代经典剧目。</p>
+          <p>为了照顾移动网络环境，播放器提供"智能清晰度"选项，会依据实时带宽在 720P 与 1080P 之间平滑切换，切换过程不黑屏、不跳段。这是很多用户选择留在官网追剧的直接原因，也是我们对"专业"二字的实际回应。</p>
+        </div>
+        <div class="k-col">
+          <h3><span>03</span>创作者社区如何反哺内容生态</h3>
+          <p>五姑娘影院不只是播放器。平台聚集了 12.6 万注册创作者，其中约 3,000 位是稳定更新的剧评人、剪辑师与幕后从业者。他们产出的解析、混剪、幕后花絮与片单推荐，构成官网内容生态的第二条腿。我们为创作者提供正版素材授权、分镜模板与收益分成，也设立了内容评审委员会，由资深编辑与社区代表共同投票，避免流量逻辑压过品质标准。</p>
+          <p>2026 年平台启动"冬日剧集挑战赛"，鼓励创作者围绕冬季题材进行原创短片创作，报名通道开放首日即收到 1,180 份投稿。这类比赛不是营销噱头，而是我们持续运营社区的具体方式：让真实的人被看见，让好的内容有出口。</p>
+          <h3><span>04</span>用户至上的观看体验设计</h3>
+          <p>从产品细节看，五姑娘影院官网做了很多"不显眼但有用"的设计：剧集列表页支持按年代、地区、题材三个维度组合筛选；播放页提供"只看主角线"的智能剪辑版本；收藏夹可跨设备同步，换手机也能从上次暂停的那一秒继续。我们相信，值得信赖的平台不是靠一句口号，而是靠每一次点击的顺畅累积出来的。</p>
+          <p>未来一年，平台将继续深耕剧集垂直领域，扩充经典剧目修复计划，并开放更多创作者共创席位，让"电视剧全集在线看"这件事，既有品质，也有人情味。</p>
+        </div>
+      </div>
+      <div class="k-aside" style="margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+        <div class="kbox">
+          <h4>正版授权</h4>
+          <p>全部剧集均具备完整版权链，支持官方渠道核验，拒绝盗录与二次搬运。</p>
+        </div>
+        <div class="kbox">
+          <h4>高清修复</h4>
+          <p>37 部经典剧目已完成 4K 修复，保留胶片颗粒感的同时提升暗部细节。</p>
+        </div>
+        <div class="kbox">
+          <h4>社区共创</h4>
+          <p>创作者可申请素材授权与联合企划，优质内容将进入官网首页推荐位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 M4 -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="topics-title">专题企划 · 冬季观剧企划</h2>
+          <p>由五姑娘影院编辑部与社区创作者共同策划，围绕冬季、家庭与城市记忆展开的三组主题片单。</p>
+        </div>
+        <span class="chip amber">3 个专题进行中</span>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <div class="top">
+            <h3>长夜有灯 · 年代剧合辑</h3>
+            <p class="desc">收集 12 部以家庭变迁为线索的年代剧，从八十年代筒子楼到千禧年新区，拼出一条普通人的时间线。</p>
+            <span class="status"><i></i>更新至第 3 期 · 编辑推荐</span>
+          </div>
+          <ul>
+            <li>《长街灯火》全集 · 4K 修复版</li>
+            <li>《旧厂春秋》全 28 集</li>
+            <li>《母亲的缝纫机》特别篇</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="top">
+            <h3>城市切片 · 都市生活观察</h3>
+            <p class="desc">把镜头对准写字楼、便利店与地铁末班车，六部都市剧呈现同一种生活里的不同答案。</p>
+            <span class="status"><i></i>每周五更新 · 社区共创</span>
+          </div>
+          <ul>
+            <li>《合租日记》第 4 季连播</li>
+            <li>《凌晨三点的便利店》</li>
+            <li>《第十三层》职场线剪辑版</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="top">
+            <h3>山与海之间 · 纪录片剧场</h3>
+            <p class="desc">自然、在地文化与手艺人的日常，八部纪录片带观众离开屏幕里的城市，去到风真正吹过的地方。</p>
+            <span class="status"><i></i>已完结 · 高清专区</span>
+          </div>
+          <ul>
+            <li>《山径》全 8 集 4K</li>
+            <li>《海岸线以北》</li>
+            <li>《一把刻刀的一年》</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 M5 -->
+  <section id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="authors-title">创作者矩阵 · 与五姑娘影院一起成长</h2>
+          <p>他们中有剧评人、剪辑师、纪录片导演与幕后从业者，用专业与真实共同丰富平台的内容生态。</p>
+        </div>
+        <span class="chip">共 12.6 万创作者</span>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#6ee7b7,#4cc9f0)">沈</div>
+          <div>
+            <h4>沈行舟 <span>导演 · 认证创作者</span></h4>
+            <div class="field">年代剧 / 家庭叙事</div>
+            <p>五姑娘影院签约导演，《长街灯火》总导演。从业十八年，擅长用长镜头记录普通家庭的日常褶皱，坚持实景拍摄与素人演员混搭。</p>
+            <div class="nums">作品 <b>26</b> 部 · 粉丝 <b>48.2万</b></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#f472b6,#fbbf24)">李</div>
+          <div>
+            <h4>李迟 <span>悬疑编剧</span></h4>
+            <div class="field">悬疑 / 短剧结构</div>
+            <p>《雾港十二时》编剧兼制片人。喜欢把故事压缩在极短时间跨度里，让每个角色都带着秘密出场，被社区称为"细节控编剧"。</p>
+            <div class="nums">作品 <b>14</b> 部 · 粉丝 <b>31.6万</b></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#4cc9f0,#a78bfa)">顾</div>
+          <div>
+            <h4>顾南山 <span>纪录片导演</span></h4>
+            <div class="field">自然人文 / 长线跟拍</div>
+            <p>《山径》导演，用整整一年跟拍四组山民家庭。主张纪录片应当"慢一点"，反对过度剪辑，作品以克制的镜头语言见长。</p>
+            <div class="nums">作品 <b>9</b> 部 · 粉丝 <b>22.8万</b></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#fbbf24,#f472b6)">孟</div>
+          <div>
+            <h4>孟小满 <span>轻喜剧主创</span></h4>
+            <div class="field">生活喜剧 / 都市观察</div>
+            <p>《合租日记》主创，从短视频起家，擅长把合租、加班、相亲这些琐事写成让人笑出声的段子，作品累计播放破两亿。</p>
+            <div class="nums">作品 <b>41</b> 部 · 粉丝 <b>63.5万</b></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 M8 -->
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="reviews-title">真实口碑 · 来自社区的短评</h2>
+          <p>以下评论来自平台社区用户，未做删改。五姑娘影院坚持用户至上，欢迎每一条具体而诚实的反馈。</p>
+        </div>
+        <span class="chip pink">综合评分 9.2 / 10</span>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who"><i style="background:#6ee7b7">林</i><span>林间的风 · 追剧 3 年</span></div>
+          <div class="stars">★★★★★</div>
+          <p>全集一口气看完真的太爽了，《长街灯火》最后两集我在客厅哭到凌晨。画质很稳，没有那种突然糊掉的情况。</p>
+        </article>
+        <article class="review">
+          <div class="who"><i style="background:#4cc9f0">阿</i><span>阿豆不吃豆 · 新用户</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>刚注册，列表筛选挺细的，按年代找老剧很快。就是希望增加一个"只看已完结"的快捷开关，省得逐部点进去看。</p>
+        </article>
+        <article class="review">
+          <div class="who"><i style="background:#f472b6">剪</i><span>剪辑师老赵 · 创作者</span></div>
+          <div class="stars">★★★★★</div>
+          <p>作为同行说句公道话，素材授权流程在同类平台里算规范的，填表后三天内就有回复，二创混剪的版权说明也写得清楚。</p>
+        </article>
+        <article class="review">
+          <div class="who"><i style="background:#fbbf24">周</i><span>周末补剧人</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>断点续播很贴心，换手机接着看不用重新找集数。希望字幕字号能再大一号，家里老人看稍微有点费劲。</p>
+        </article>
+        <article class="review">
+          <div class="who"><i style="background:#a78bfa">小</i><span>小满的观众 · 社区活跃</span></div>
+          <div class="stars">★★★★★</div>
+          <p>专题企划是真的用心，不是随便拉个片单凑数。山与海那个合辑让我第一次看完了一整部纪录片，还去查了拍摄地。</p>
+        </article>
+        <article class="review">
+          <div class="who"><i style="background:#6ee7b7">城</i><span>城南旧事 · 老用户</span></div>
+          <div class="stars">★★★★★</div>
+          <p>从最早只有几百部剧用到现在，能感觉到平台在慢慢变好。老剧修复这件事特别值得夸，画面干净但没把颗粒感修没了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：FAQ + 企业动态 + 合作 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <h2 id="faq-title">帮助中心 · 常见问题</h2>
+          </div>
+          <details class="faq">
+            <summary>为什么要选择在五姑娘影院官网看剧？</summary>
+            <p>官网提供正版高清片源、完整的全集剧集与无跳转的连续播放体验，同时配有字幕自定义、断点续播与智能清晰度等功能。相比非授权渠道，官网在画质稳定性与隐私安全上更有保障。</p>
+          </details>
+          <details class="faq">
+            <summary>电视剧全集在线看需要付费吗？</summary>
+            <p>平台大部分剧集可免费观看，部分自制剧与 4K 修复专区提供会员专享。所有剧集均不设关键集付费卡点，正片前贴片时长不超过 15 秒，具体以剧集页面标注为准。</p>
+          </details>
+          <details class="faq">
+            <summary>如何投稿成为平台的创作者？</summary>
+            <p>点击页面中的「我要投稿」按钮，填写作品链接与创作方向说明即可。平台编辑会在三个工作日内完成初审，通过后可申请正版素材授权与联合企划支持，优秀作品将进入首页推荐位。</p>
+          </details>
+          <details class="faq">
+            <summary>播放不流畅或画质变差怎么办？</summary>
+            <p>播放器默认开启智能清晰度，会依据网络状况自动切换码率。若持续出现卡顿，可手动在播放设置中锁定 720P，或切换网络环境后刷新页面。如问题仍未解决，请通过页脚的联系方式反馈。</p>
+          </details>
+          <details class="faq">
+            <summary>收藏和观看记录会跨设备同步吗？</summary>
+            <p>使用同一账号登录即可同步收藏夹与播放进度，换设备后可从上次暂停的位置继续观看。未登录状态下记录仅保存在本地浏览器。</p>
+          </details>
+          <details class="faq">
+            <summary>平台如何保证剧集版权正规？</summary>
+            <p>所有上线剧集均需通过版权文件核验，平台设有专门的法务与内容审核团队，对授权链路进行逐级确认。如用户发现疑似侵权内容，可点击播放页的「反馈」按钮提交举报，我们将在核实后处理。</p>
+          </details>
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <h2>企业动态 · 官方发布</h2>
+          </div>
+          <div class="news">
+            <div class="news-item">
+              <time>2026.11.28</time>
+              <div>「冬日剧集挑战赛」正式开启报名，面向全站创作者征集冬季题材原创短片，评审团由编辑与社区代表组成。</div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.20</time>
+              <div>经典剧目修复计划第三批上线，新增《旧厂春秋》等 12 部剧集的 4K 版本，暗部细节与音轨同步优化。</div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.09</time>
+              <div>播放器更新至 5.2 版，新增字幕字号自定义与"只看主角线"智能剪辑功能，移动端适配全面优化。</div>
+            </div>
+            <div class="news-item">
+              <time>2026.10.26</time>
+              <div>平台与四家在地文化机构达成合作，共同推进城市纪录影像的拍摄与展映，首批作品将于明年初上线。</div>
+            </div>
+          </div>
+
+          <h2 style="font-size:20px;margin:28px 0 14px">合作品牌与伙伴</h2>
+          <div class="partners">
+            <div class="partner">山野影像</div>
+            <div class="partner">城南放映室</div>
+            <div class="partner">长街文化</div>
+            <div class="partner">潮汐制片</div>
+          </div>
+
+          <div class="kbox" style="margin-top:22px">
+            <h4>联系与投稿</h4>
+            <p>内容合作：creator@wuguniang.example<br>用户反馈：support@wuguniang.example<br>工作日 10:00–19:00 在线响应</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7z" fill="#0b2b21"/></svg>
+          </span>
+          <span class="brand-name">五姑娘影院<small>WUGUNIANG CINEMA</small></span>
+        </a>
+        <p>五姑娘影院官方网站 · 专注电视剧全集在线看的高清正版视频平台，坚持原创、正版与用户至上，持续运营值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h5>内容导航</h5>
+        <ul>
+          <li><a href="#videos">热门剧集</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>关于平台</h5>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#topics">企业动态</a></li>
+          <li><a href="#faq">联系投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>服务与支持</h5>
+        <ul>
+          <li><a href="#faq">观看指南</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">隐私政策</a></li>
+          <li><a href="#videos">官方发布</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 五姑娘影院 官方网站 · 版权所有 · 持续运营中</span>
+      <span>广播电视节目制作经营许可（示例）编号 0000000 · 备案号 京ICP备00000000号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p class="sub">填写作品信息，平台编辑将在三个工作日内完成初审。</p>
+    <input type="text" id="subTitle" placeholder="作品标题">
+    <textarea id="subDesc" placeholder="作品简介与创作方向，例如：年代剧解析 / 纪录片跟拍……"></textarea>
+    <button class="btn btn-p" id="subSend">提交审核</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p class="sub">请描述你遇到的问题，我们会核实处理。</p>
+    <textarea id="reportDesc" placeholder="例如：某剧集第 5 集字幕错位 / 疑似侵权内容……"></textarea>
+    <button class="btn btn-p" id="reportSend">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 720){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  var q = document.getElementById('q');
+  var fb = document.getElementById('searchFb');
+  var pool = [
+    '《长街灯火》全集 · 年代剧',
+    '《雾港十二时》第 2 季 · 悬疑',
+    '《早餐铺的春天》全集 · 治愈',
+    '《山径》纪录片 · 4K',
+    '《合租日记》第 4 季 · 轻喜剧',
+    '《旧厂春秋》全 28 集 · 年代剧',
+    '《海岸线以北》· 纪录片',
+    '沈行舟 · 导演',
+    '李迟 · 悬疑编剧',
+    '顾南山 · 纪录片导演'
+  ];
+  function doSearch(){
+    var v = q.value.trim();
+    if(!v){ fb.classList.remove('show'); return; }
+    var hit = pool.filter(function(x){ return x.indexOf(v) > -1; });
+    if(hit.length){
+      fb.innerHTML = '找到 <strong>' + hit.length + '</strong> 条相关结果：<br>' + hit.slice(0,4).join('<br>');
+    }else{
+      fb.innerHTML = '暂无与「' + v.replace(/[<>&]/g,'') + '」完全匹配的剧集，<br>可尝试搜索剧名、题材或创作者昵称。';
+    }
+    fb.classList.add('show');
+  }
+  q.addEventListener('input', doSearch);
+  q.addEventListener('focus', doSearch);
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) fb.classList.remove('show');
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var n = like.querySelector('.n');
+      var cur = n ? parseFloat(n.textContent.replace(/[^\d.]/g,'')) : 0;
+      var unit = n && /万/.test(n.textContent) ? 1 : 0;
+      like.classList.toggle('on');
+      if(n){
+        if(unit){
+          cur = (cur + (like.classList.contains('on') ? 0.1 : -0.1));
+          n.textContent = cur.toFixed(1) + '万';
+        }else{
+          cur = cur + (like.classList.contains('on') ? 1 : -1);
+          n.textContent = cur > 0 ? cur : 0;
+        }
+      }
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      fav.classList.toggle('on');
+      toast(fav.classList.contains('on') ? '已加入收藏，可在「我的追剧」中查看' : '已取消收藏');
+      return;
+    }
+    var share = e.target.closest('[data-share]');
+    if(share){
+      var text = '五姑娘影院 · 电视剧全集在线看';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制，可分享给好友');
+        }).catch(function(){ toast('分享链接：' + text); });
+      }else{
+        toast('分享链接：' + text);
+      }
+      return;
+    }
+    var rep = e.target.closest('[data-report]');
+    if(rep){ openModal('reportModal'); return; }
+    var ob = e.target.closest('[data-open]');
+    if(ob){ openModal(ob.getAttribute('data-open')); return; }
+    if(e.target.closest('[data-close]')){ closeModals(); }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('show');
+  }
+  function closeModals(){
+    Array.prototype.forEach.call(document.querySelectorAll('.modal.show'), function(m){ m.classList.remove('show'); });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.modal'), function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  document.getElementById('subSend').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ toast('请先填写作品标题'); return; }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+    closeModals();
+    toast('投稿已提交，编辑将在三个工作日内联系你');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var d = document.getElementById('reportDesc').value.trim();
+    if(!d){ toast('请填写反馈内容'); return; }
+    document.getElementById('reportDesc').value = '';
+    closeModals();
+    toast('反馈已收到，感谢你的监督');
+  });
+
+  /* 回到顶部 */
+  var top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ top.classList.add('show'); }else{ top.classList.remove('show'); }
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                       </html>
